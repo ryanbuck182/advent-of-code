@@ -9,14 +9,12 @@ source = { virtual = "." }
 dependencies = [
     { name = "ipykernel" },
     { name = "nb-clean" },
-    { name = "stagelint" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "nb-clean", specifier = ">=6.0.0" },
-    { name = "stagelint", specifier = ">=0.2.2" },
 ]
 
 [[package]]
@@ -476,19 +474,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/28/e3/55dcc2cfbc3ca9c29519eb6884dd1415ecb53b0e934862d3559ddcb7e20b/stack_data-0.6.3.tar.gz", hash = "sha256:836a778de4fec4dcd1dcd89ed8abff8a221f58308462e1c4aa2a3cf30148f0b9", size = 44707, upload-time = "2023-09-30T13:58:05.479Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f1/7b/ce1eafaf1a76852e2ec9b22edecf1daa58175c090266e9f6c64afcd81d91/stack_data-0.6.3-py3-none-any.whl", hash = "sha256:d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695", size = 24521, upload-time = "2023-09-30T13:58:03.53Z" },
-]
-
-[[package]]
-name = "stagelint"
-version = "0.2.2"
-source = { registry = "https://pypi.org/simple" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/fa/db/2b413f899719a51eed5a50e6d119f0d62d14fb73f8e83170f84394ce370c/stagelint-0.2.2-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:19e5c8e7c0b6f366791d4963e3e1ae979795e4d6b062e35cdbc5bddfaba1c474", size = 2051572, upload-time = "2026-10-29T13:02:37.323Z" },
-    { url = "https://files.pythonhosted.org/packages/b7/cc/aec8cf9dd555af88678d19b53b25cf317d2937544396156e097578383c78/stagelint-0.2.2-py3-none-macosx_11_0_arm64.whl", hash = "sha256:28cfadef248d1684e0045c15a74c42ba48a76b56c24375660bd2b8a13d2621d6", size = 1965913, upload-time = "2026-10-29T13:02:39.1Z" },
-    { url = "https://files.pythonhosted.org/packages/4a/bf/1b95c4a355616686e4254d0568646fa8fe53765019d1633c282cf367528a/stagelint-0.2.2-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_2_aarch64.whl", hash = "sha256:b974928f39aa44f8e0c916cd828eda062fac63267871d6539aa3e74ed3c39bca", size = 2318965, upload-time = "2026-10-29T13:02:40.732Z" },
-    { url = "https://files.pythonhosted.org/packages/c3/6c/3dd1f68b402605dc4d801af56c9381313a3ef2a96c1870fdcb71f346ded8/stagelint-0.2.2-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.musllinux_1_2_x86_64.whl", hash = "sha256:43145b470ce9346ef883c39f1d5f6c950d5a522165bf96e7853e0996f5a3f3ee", size = 2346525, upload-time = "2026-10-29T13:02:42.24Z" },
-    { url = "https://files.pythonhosted.org/packages/b2/18/029edc4d87673114398ee37746733638b08a76192773b0384c6b1ad7fe4d/stagelint-0.2.2-py3-none-win_amd64.whl", hash = "sha256:05d08917d3e22999f1f9755a1c321591ba4bc92c681b4a38ee0c6b496b3b5630", size = 2205553, upload-time = "2026-10-29T13:02:43.792Z" },
-    { url = "https://files.pythonhosted.org/packages/1e/80/2ab6f9cd28d4584cc5252e5bb3ea289a949e36c949f1a204fbfed033152a/stagelint-0.2.2-py3-none-win_arm64.whl", hash = "sha256:74f48bf6034ba813acbed14b5572cbb0707889096b798e2ae799901b66f97deb", size = 2089951, upload-time = "2026-10-29T13:02:45.551Z" },
 ]
 
 [[package]]
